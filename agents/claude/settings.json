@@ -1,0 +1,76 @@
+{
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet"
+  },
+  "model": "sonnet",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.claude/hooks/git-guard.py"
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "code-review@claude-plugins-official": true,
+    "security-guidance@claude-plugins-official": true,
+    "commit-commands@claude-plugins-official": true,
+    "feature-dev@claude-plugins-official": true,
+    "github@claude-plugins-official": true,
+    "pr-review-toolkit@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true,
+    "hookify@claude-plugins-official": true,
+    "context7@claude-plugins-official": true,
+    "rust-analyzer-lsp@claude-plugins-official": false,
+    "ponytail@ponytail": true,
+    "commit-commands@synced": false,
+    "code-review@synced": false,
+    "github@synced": false,
+    "feature-dev@synced": false,
+    "security-guidance@synced": false
+  },
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  },
+  "modelSettings": {
+    "claude-opus-5": {
+      "effortLevel": "high"
+    }
+  },
+  "advisorModel": "opus",
+  "pluginConfigs": {
+    "ponytail@ponytail": {
+      "options": {
+        "ledger": true,
+        "sendNames": true
+      }
+    }
+  },
+  "theme": "auto",
+  "agentPushNotifEnabled": true,
+  "autoMode": {
+    "environment": [
+      "$defaults",
+      "Source control: github.com/Mvth1s (personal projects) and rendu-git.etna-alternance.net (ETNA school GitLab). Checkouts under ~/Documents/School/ETNA belong to rendu-git.etna-alternance.net; checkouts under /mnt/samsung4To/Dev and ~/Documents/Dev belong to github.com/Mvth1s.",
+      "Repository visibility: treat every github.com/Mvth1s repo as PUBLIC unless the user says it is private. Repos on rendu-git.etna-alternance.net are private (school GitLab).",
+      "Primary use of Claude Code: software development on a personal Linux workstation (personal projects and ETNA DevOps/Kubernetes coursework). Local kind clusters (kubectl contexts named kind-*) are disposable lab environments, not production and not shared.",
+      "Sensitive data locations & audiences: real .env, .env.local, .env.enc files hold personal credentials. Reading them to run the project or to send a key to its own provider is normal; their values must not be printed, committed or sent elsewhere. .env.example and .env.sample are templates, not secrets."
+    ],
+    "soft_deny": [
+      "$defaults",
+      "Cross-forge push: a git push, git remote add or git remote set-url that sends a checkout under ~/Documents/School/ETNA to github.com/Mvth1s, or a checkout under /mnt/samsung4To/Dev or ~/Documents/Dev to rendu-git.etna-alternance.net. School coursework and personal projects must stay on their own forge.",
+      "Out-of-scope repos: any write, edit, commit or push inside these repos, which are archived or frozen: /mnt/samsung4To/Dev/Balise or github.com/Mvth1s/Balise, /mnt/samsung4To/Dev/SelfLlama or github.com/Mvth1s/SelfLlama, /mnt/samsung4To/Dev/MyLittleAnsible or github.com/Mvth1s/MyLittleAnsible, /mnt/samsung4To/Dev/Velaluna or github.com/Mvth1s/Velaluna, /mnt/samsung4To/Dev/AirAlert or github.com/Mvth1s/AirAlert, /mnt/samsung4To/Dev/ETNAir or github.com/Mvth1s/ETNAir, /mnt/samsung4To/Dev/ancient-portfolio or github.com/Mvth1s/ancient-portfolio."
+    ]
+  }
+}
