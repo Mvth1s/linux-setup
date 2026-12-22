@@ -72,7 +72,7 @@ Ce choix détermine quel script d'extras accompagne l'option `[8]` du menu et «
 ## Ce qui est installé
 
 ### Paquets système
-`zsh` `curl` `wget` `git` `htop` `btop` `tree` `ripgrep` `fzf` `eza` `bat` `tmux` `neofetch` `jq` `neovim` `ranger` `rsync` `nmap` `pipx` `imagemagick`
+`zsh` `curl` `wget` `git` `htop` `btop` `tree` `ripgrep` `fzf` `eza` `bat` `tmux` `jq` `neovim` `ranger` `rsync` `nmap` `pipx` `imagemagick`
 
 ### Applications natives
 - **Brave Browser** — navigateur axé vie privée (script officiel)

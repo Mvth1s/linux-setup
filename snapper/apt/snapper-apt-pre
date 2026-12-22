@@ -5,5 +5,5 @@
 # côté apt/dpkg, contrairement au plugin libdnf5-plugin-actions de Fedora).
 set -euo pipefail
 
-number="$(snapper create -t pre -p -d 'apt transaction')"
+number="$(snapper create -t pre -p -c number -d 'apt transaction')"
 echo "$number" > /run/snapper-apt-pre-number

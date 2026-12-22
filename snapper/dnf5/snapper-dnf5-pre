@@ -4,5 +4,5 @@
 # variable tmp.snapper_pre_number, réutilisée par snapper-dnf5-post.
 set -euo pipefail
 
-number="$(snapper create -t pre -p -d 'dnf5 transaction')"
+number="$(snapper create -t pre -p -c number -d 'dnf5 transaction')"
 echo "tmp.snapper_pre_number=${number}"

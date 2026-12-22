@@ -25,7 +25,7 @@ link_config() {
         rm -rf "$dest"
     fi
 
-    ln -sf "$src_abs" "$dest"
+    ln -sfn "$src_abs" "$dest"
     log_success "Symlink : $dest"
 }
 
