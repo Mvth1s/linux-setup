@@ -7,5 +7,5 @@ set -euo pipefail
 pre_number="${1:-}"
 
 if [[ -n "$pre_number" ]]; then
-    snapper create -t post --pre-number "$pre_number" -d 'dnf5 transaction'
+    snapper create -t post --pre-number "$pre_number" -c number -d 'dnf5 transaction'
 fi

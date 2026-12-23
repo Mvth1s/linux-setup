@@ -30,6 +30,7 @@ if systemctl is-active --quiet systemd-resolved 2>/dev/null; then
 [Resolve]
 DNS=9.9.9.9 149.112.112.112
 FallbackDNS=1.1.1.1 1.0.0.1
+Domains=~.
 DNSSEC=yes
 DNSOverTLS=opportunistic
 EOF

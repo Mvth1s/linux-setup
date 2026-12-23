@@ -179,7 +179,7 @@ Sur Debian/Ubuntu, utilise `apt-get update`/`upgrade` directement (avec filtrage
 ### Étape 2 — Paquets communs
 ```
 zsh curl wget git htop btop tree unzip zip
-ripgrep fzf eza bat tmux neofetch
+ripgrep fzf eza bat tmux
 xclip wl-clipboard jq neovim ranger rsync
 net-tools nmap pipx imagemagick
 ```

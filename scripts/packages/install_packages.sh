@@ -17,7 +17,7 @@ log_success "Système à jour"
 log_step "Installation des paquets communs"
 PACKAGES=(
     zsh curl wget git htop btop tree unzip zip
-    ripgrep fzf eza bat tmux neofetch
+    ripgrep fzf eza bat tmux
     xclip wl-clipboard jq neovim ranger rsync
     net-tools nmap pipx imagemagick
 )

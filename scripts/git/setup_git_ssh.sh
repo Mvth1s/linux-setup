@@ -70,12 +70,12 @@ _prompt_passphrase() {
     while true; do
         read -rsp "Passphrase pour $label : " pass1; echo >&2
         if [[ -z "$pass1" ]]; then
-            log_warn "La passphrase ne peut pas être vide — réessaie"
+            log_warn "La passphrase ne peut pas être vide — réessaie" >&2
             continue
         fi
         read -rsp "Confirme la passphrase : " pass2; echo >&2
         if [[ "$pass1" != "$pass2" ]]; then
-            log_warn "Les passphrases ne correspondent pas — réessaie"
+            log_warn "Les passphrases ne correspondent pas — réessaie" >&2
             continue
         fi
         printf '%s' "$pass1"

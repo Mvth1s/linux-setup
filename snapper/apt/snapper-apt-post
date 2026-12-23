@@ -8,6 +8,6 @@ pre_number_file="/run/snapper-apt-pre-number"
 
 if [[ -f "$pre_number_file" ]]; then
     pre_number="$(cat "$pre_number_file")"
-    snapper create -t post --pre-number "$pre_number" -d 'apt transaction'
+    snapper create -t post --pre-number "$pre_number" -c number -d 'apt transaction'
     rm -f "$pre_number_file"
 fi
